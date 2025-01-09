@@ -1,1 +1,1 @@
-Welcome to the bandwagonhost wiki!
+[搬瓦工官方测试 IP](/搬瓦工官方测试-IP)
